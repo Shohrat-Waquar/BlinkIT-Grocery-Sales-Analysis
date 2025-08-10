@@ -45,6 +45,7 @@ DAX – Calculated Measures & KPIs
 Data Storytelling – Turning data into actionable insights
 
 📷 Dashboard Preview
+https://github.com/Shohrat-Waquar/BlinkIT-Grocery-Sales-Analysis/blob/main/Dashboard.png
 
 
 🚀 How to Use
